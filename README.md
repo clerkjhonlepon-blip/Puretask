@@ -1,2 +1,2 @@
 # Puretask
-https://ymopemexswbvkvpeqres.supabase.co/rest/v1/
+ymopemexswbvkvpeqres sb_publishable_-9vcr36t6j-cEpjxW64SIQ_fcyxQAsX
